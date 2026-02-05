@@ -1,0 +1,56 @@
+{
+  "backup": {
+    "directory": "./ai_identity_backups",
+    "retention_days": 30,
+    "auto_run_interval_hours": 4,
+    "encrypt_sensitive": true
+  },
+  "files": {
+    "critical": [
+      "IDENTITY.md",
+      "USER.md",
+      "SOUL.md",
+      "MEMORY.md",
+      "AGENTS.md",
+      "TOOLS.md",
+      "HEARTBEAT.md"
+    ],
+    "optional": [
+      "CONFIG.md",
+      "PREFERENCES.md",
+      "memory/*.md"
+    ]
+  },
+  "frameworks": {
+    "openclaw": [
+      "IDENTITY.md",
+      "USER.md",
+      "SOUL.md",
+      "MEMORY.md",
+      "AGENTS.md",
+      "TOOLS.md",
+      "HEARTBEAT.md",
+      "openclaw.json",
+      "memory/*.md"
+    ],
+    "autogen": [
+      "agent_config.json",
+      "user_profile.json",
+      "memory_store.json",
+      "behaviors.json",
+      "skills.json"
+    ],
+    "langchain": [
+      "memory_store.json",
+      "agent_state.json",
+      "conversation_history.json",
+      "knowledge_base.json"
+    ]
+  },
+  "storage": {
+    "local": true,
+    "encrypted": true,
+    "nostr": false,
+    "cloud": false
+  }
+}
